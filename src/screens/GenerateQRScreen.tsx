@@ -28,12 +28,6 @@ export default function GenerateQRScreen({navigation, route}: NativeStackScreenP
   return (
     <ScrollView contentContainerStyle={s.page} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets>
       <Button plain title={a.bank || 'Select bank *'} onPress={() => setOpen(true)} />
-      
-
-    {BANKS.find(b => b.bankName === a.bank)?.cipsCode && ([] as const).map(type => (
-        <Button key={type} plain={a.accountType !== type} title={`${type} account`}
-          onPress={() => setA(old => ({...old, accountType: type}))} />
-      ))}
       <Field label="Account holder name *" value={a.holder} onChangeText={set('holder')} maxLength={80} />
       <Field label="Account number *" value={a.number} onChangeText={set('number')} maxLength={40} autoCapitalize="characters" />
       <Field label="Saved name" value={a.label} onChangeText={set('label')} maxLength={50} />

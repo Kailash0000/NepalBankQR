@@ -42,7 +42,7 @@ export const BANKS: Bank[] = [
   {bankName: 'Karnali Development Bank Limited', bankCode: 'KDBLNPKA', cipsCode: null},
   {bankName: 'Excel Development Bank Limited', bankCode: 'EDBLNPKA', cipsCode: '7502'},
   {bankName: 'Miteri Development Bank Limited', bankCode: 'MIDBNPKA', cipsCode: '7509'},
-  {bankName: 'Corporate Development Bank Limited', bankCode: '	CDBLNPKA', cipsCode: '9908'},
+  {bankName: 'Corporate Development Bank Limited', bankCode: 'CDBLNPKA', cipsCode: '9908'},
   {bankName: 'Sindhu Bikas Bank Limited', bankCode: null, cipsCode: '6401'},
   {bankName: 'Salapa Bikas Bank Limited', bankCode: null, cipsCode: '7608'},
   {bankName: 'Green Development Bank Limited', bankCode: null, cipsCode: '7517'},

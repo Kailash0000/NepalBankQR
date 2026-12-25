@@ -5,8 +5,17 @@
     "version": "1.0.0",
     "android": {
       "package": "com.nepalbankqr.app",
-      "permissions": ["android.permission.WRITE_EXTERNAL_STORAGE"],
-      "blockedPermissions": ["android.permission.INTERNET"]
+      "permissions": [
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "blockedPermissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0ab08d53-1950-40aa-b34c-90bac69a3e5b"
+      }
     }
   }
 }

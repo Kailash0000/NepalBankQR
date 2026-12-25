@@ -15,12 +15,11 @@ export function validate(a: BankAccount) {
   const bank = findBank(v.bank);
   v.bank = bank?.bankName ?? v.bank;
   const error = !bank ? 'Select a bank from the list.'
-    : !bank.bankCode || !bank.cipsCode ? 'This bank is not supported yet, so a QR cannot be made.'
-    : bank.cipsCode && !v.accountType ? 'Select the account type.'
+    : !bank.bankCode && !bank.cipsCode ? 'This bank is not supported yet, so a QR cannot be made.'
+    : !bank.cipsCode ? 'Select the account type.'
     : !v.holder ? 'Enter the account holder name.'
     : !v.number ? 'Enter the account number.'
-    : !/^[A-Za-z0-9-]{5,30}$/.test(v.number) ? 'Account number must be 5–30 letters, digits or hyphens.'
-    : v.mobile && !/^\d{10}$/.test(v.mobile) ? 'Mobile number must be 10 digits.' : '';
+    : !/^[A-Za-z0-9-]{5,30}$/.test(v.number) ? 'Account number must be 5–30 digits .': '';
   v.label = v.label || `My ${v.bank} account`;
   return {error, value: v};
 }
