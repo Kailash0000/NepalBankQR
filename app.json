@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Nepal Bank QR",
+    "slug": "nepal-bank-qr",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.nepalbankqr.app",
+      "permissions": ["android.permission.WRITE_EXTERNAL_STORAGE"],
+      "blockedPermissions": ["android.permission.INTERNET"]
+    }
+  }
+}
