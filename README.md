@@ -13,6 +13,10 @@ npx expo start
 ask chatgpt to install in mobile . you can install by using expo.dev .
 
 
+{"accountNumber":"00222687800012","accountName":"KAILASH KUMAR DEVKOTA","bankCode":"HIMANPKA","bankCodeCIPS":"0701"}
+you can create using this format in qr generator website using your bank detail . 
+
+
 
 
 
