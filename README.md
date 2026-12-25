@@ -1,4 +1,21 @@
 # Nepal Bank QR
+step 1:
+npm install
+
+step 2:to run in website 
+npx expo start --web
+
+
+in vs code
+npx expo start
+
+
+ask chatgpt to install in mobile . you can install by using expo.dev .
+
+
+
+
+
 
 React Native CLI + TypeScript. Screens in `src/screens`, QR format and validation in `src/services/qrGenerator.ts`, local storage (AsyncStorage) and PNG export beside it, bank list in `src/data/banks.ts`.
 
